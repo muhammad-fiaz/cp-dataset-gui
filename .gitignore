@@ -45,7 +45,6 @@ Icon?
 
 # IDEs and editors
 .idea/
-.vscode/
 *.sublime-workspace
 *.sublime-project
 
@@ -118,3 +117,4 @@ desktop.ini
 
 # GitHub Codespaces
 .github/codespaces/
+config.bat
