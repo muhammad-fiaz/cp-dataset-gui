@@ -33,6 +33,11 @@ from PyQt6.QtWidgets import (
 from PyQt6.QtCore import Qt
 from PyQt6.QtGui import QIcon
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 # Path to the logo icon
 LOGO_ICON_PATH = "assets/images/logo.ico"
 

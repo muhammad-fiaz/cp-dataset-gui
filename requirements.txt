@@ -22,7 +22,7 @@ numpy==2.3.3
     #   matplotlib
 packaging==25.0
     # via matplotlib
-pillow==11.3.0
+pillow==13.0.0
     # via matplotlib
 pyparsing==3.2.3
     # via matplotlib
