@@ -36,7 +36,6 @@ from PyQt6.QtGui import QIcon
 # Path to the logo icon
 LOGO_ICON_PATH = "assets/images/logo.ico"
 
-
 # Visualization Dialog
 class VisualizationDialog(QDialog):
     """Dialog for displaying visualizations and data relations of the CP dataset."""
@@ -228,9 +227,7 @@ class VisualizationDialog(QDialog):
         tab.setLayout(vbox)
         return tab
 
-
 DB_FILE = "cp_dataset.db"
-
 
 def show_alert(parent, text, title="Alert"):
     """Show a warning alert message box."""
@@ -239,14 +236,12 @@ def show_alert(parent, text, title="Alert"):
     except Exception as e:
         print(f"Failed to show alert: {e}")
 
-
 def show_error(parent, text, title="Error"):
     """Show an error message box."""
     try:
         QMessageBox.critical(parent, title, text)
     except Exception as e:
         print(f"Failed to show error: {e}")
-
 
 def init_db():
     """Initialize the database and create tables if they do not exist."""
@@ -295,7 +290,6 @@ def init_db():
     except Exception as e:
         show_error(None, f"Database initialization failed: {e}")
 
-
 class ImplementationDialog(QDialog):
     """Dialog for adding or editing an implementation for a solution."""
 
@@ -337,7 +331,6 @@ class ImplementationDialog(QDialog):
             "code": self.code_edit.toPlainText(),
             "notes": self.notes_edit.toPlainText(),
         }
-
 
 class SolutionDialog(QDialog):
     """Dialog for adding or editing a solution (language) for a problem."""
@@ -425,7 +418,6 @@ class SolutionDialog(QDialog):
                 for i in range(self.impl_list.count())
             ],
         }
-
 
 class ProblemDialog(QDialog):
     """Dialog for adding or editing a problem and its solutions."""
@@ -545,7 +537,6 @@ class ProblemDialog(QDialog):
                 for i in range(self.sol_list.count())
             ],
         }
-
 
 class MainWindow(QMainWindow):
     """Main application window for the CP Dataset GUI."""
@@ -1045,7 +1036,6 @@ class MainWindow(QMainWindow):
 
                 webbrowser.open(url)
 
-
 def check_db_integrity():
     """Check if the database has the required tables and columns."""
     try:
@@ -1101,7 +1091,6 @@ def check_db_integrity():
     except Exception as e:
         return False, str(e)
 
-
 def prompt_db_reset(parent, error_msg):
     """Prompt the user to reset the database if corruption or schema change is detected."""
     msg = (
@@ -1119,7 +1108,6 @@ def prompt_db_reset(parent, error_msg):
         QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No,
     )
     return reply == QMessageBox.StandardButton.Yes
-
 
 if __name__ == "__main__":
     """Main entry point for the application."""
